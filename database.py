@@ -25,7 +25,7 @@ class Database:
             weighted_mid_price REAL    NOT NULL
             )''')
 
-    def insert_data(self, ticker: str, spread: float, mid_price: float, market_depth: float, order_imbalance: float, wmp: float) -> sqlite3.Error:
+    def insert_data(self, ticker: str, spread: float, mid_price: float, market_depth: float, order_imbalance: float, wmp: float) -> sqlite3.Error| None:
         """Save one snapshot of the metrics.
 
         If something goes wrong, return the sqlite error; if it works, return None.
