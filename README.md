@@ -18,7 +18,7 @@ The project focuses on understanding market liquidity, bid-ask spreads, market d
 - Python
 - Pandas
 - CCXT
-
+- SQlite
 
 ## Purpose
 
@@ -47,7 +47,7 @@ cd market-microstructure-analyzer
 Install the dependencies:
 
 ```bash
-pip install pandas ccxt
+pip install pandas ccxt 
 ```
 
 ## Usage
@@ -64,3 +64,4 @@ python main.py
 Developed by SebasCusu.
 
 A personal project exploring Python, quantitative finance, and market microstructure.
+Jesus loves u (:
