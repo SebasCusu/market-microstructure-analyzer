@@ -18,7 +18,7 @@ The project focuses on understanding market liquidity, bid-ask spreads, market d
 - Python
 - Pandas
 - CCXT
-- NumPy
+
 
 ## Purpose
 
@@ -47,7 +47,7 @@ cd market-microstructure-analyzer
 Install the dependencies:
 
 ```bash
-pip install pandas numpy ccxt
+pip install pandas ccxt
 ```
 
 ## Usage
