@@ -5,7 +5,7 @@ class OrderBookAnalyzer:
     """Gets the order book from an exchange and calculates some liquidity numbers."""
 
     def __init__(self, ticker: str, exchange_name: str = "binance"):
-        # The ticker is the market we want, for example "BTC/USDT".
+        # The ticker is the symbol we want, for example "BTC/USDT".
         self.ticker = ticker
         # This picks the exchange by its name, so we can change it later if we want.
         # `enableRateLimit` makes ccxt slow down the requests by itself.
