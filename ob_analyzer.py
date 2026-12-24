@@ -45,9 +45,9 @@ class OrderBookAnalyzer:
 
     def get_market_depth(self, df: pd.DataFrame) -> float:
         """How much quantity is waiting on both sides of the book."""
-        bid_qntity = df["bid_qty"].sum()
-        ask_qntity = df["ask_qty"].sum()
-        return bid_qntity + ask_qntity
+        bid_quantity = df["bid_qty"].sum()
+        ask_quantity = df["ask_qty"].sum()
+        return bid_quantity + ask_quantity
 
     def get_order_imbalance(self, df: pd.DataFrame) -> float:
         """Shows if there is more buying or more selling, from -1 to 1.
